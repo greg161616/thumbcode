@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tc-logo-grad" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#121016" stroke="#27232F" stroke-width="2"/>
+  <path d="M18 39C16.5 34.5 16.5 29.5 18 25C20.5 17.5 27.5 13 35 14C41 14.8 46 19.2 47.5 25" stroke="url(#tc-logo-grad)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M22.5 45C20.5 41 19.8 36.2 20.8 31.5C22.2 24.5 28 20 34.8 20.5C40.5 21 44.5 25.5 45 31.5C45.3 35.5 44.2 39.5 42 43" stroke="url(#tc-logo-grad)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M28 49C25.8 45.5 25 41 25.5 36.5" stroke="url(#tc-logo-grad)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M36 49C38.8 45.5 40.5 40.8 40.5 35.5" stroke="url(#tc-logo-grad)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M29 29.5L25.5 33L29 36.5" stroke="#F5F5F5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 29.5L38.5 33L35 36.5" stroke="#F5F5F5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 28.5L31 37.5" stroke="#C4B5FD" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
