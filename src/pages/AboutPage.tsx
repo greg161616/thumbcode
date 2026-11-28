@@ -1,4 +1,4 @@
-import { ArrowRight, Compass, Eye, HeartHandshake, Lightbulb, RefreshCw, ShieldCheck, User } from 'lucide-react';
+import { ArrowRight, Compass, Eye, HeartHandshake, Lightbulb, RefreshCw, ShieldCheck } from 'lucide-react';
 import { Reveal } from '../components/animations/Reveal';
 import { Layout } from '../components/layout/Layout';
 import { Button } from '../components/ui/Button';
@@ -126,9 +126,13 @@ export function AboutPage() {
           <Reveal>
             <div className="grid items-center gap-8 rounded-3xl border border-[#27232F] bg-[#121016]/85 p-8 sm:p-12 md:grid-cols-12">
               <div className="flex justify-center md:col-span-4">
-                <div className="flex h-44 w-44 flex-col items-center justify-center rounded-3xl border border-[#8B5CF6]/40 bg-[#09090B] text-center">
-                  <User className="h-14 w-14 text-[#C4B5FD]" aria-hidden="true" />
-                  <span className="mt-2 font-mono text-[11px] text-[#A1A1AA]">Founder Profile</span>
+                <div className="w-full max-w-xs overflow-hidden rounded-3xl border border-[#8B5CF6]/40 bg-[#09090B]">
+                  <img
+                    src={siteConfig.logos.profile}
+                    alt="Thumbcode — Digital Solutions at Your Fingertips"
+                    className="h-auto w-full object-cover"
+                    loading="lazy"
+                  />
                 </div>
               </div>
               <div className="md:col-span-8">

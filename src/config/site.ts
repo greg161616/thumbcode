@@ -16,6 +16,8 @@ export interface SiteConfig {
     icon: string;
     favicon: string;
     ogImage: string;
+    cover: string;
+    profile: string;
   };
   websiteUrl: string;
   contact: {
@@ -66,9 +68,11 @@ export const siteConfig: SiteConfig = {
   founderRole: 'Founder & Lead Software Developer',
   location: 'Philippines',
   logos: {
-    icon: '/logos/thumbcode-logo.svg',
-    favicon: '/favicon.svg',
-    ogImage: '/images/og-preview.svg',
+    icon: '/images/logo.png',
+    favicon: '/images/logo.png',
+    ogImage: '/images/cover.png',
+    cover: '/images/cover.png',
+    profile: '/images/profile.png',
   },
   websiteUrl,
   contact: {

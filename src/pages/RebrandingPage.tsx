@@ -23,13 +23,13 @@ export function RebrandingPage() {
   } = siteConfig.rebranding;
 
   const missingFields: string[] = [];
-  if (!previousFacebookPageName) missingFields.push('Previous Facebook Page Name');
-  if (!effectiveDate) missingFields.push('Effective Rebranding Date');
-  if (!officialFacebookPageUrl) missingFields.push('Official Facebook Page URL');
-  if (!rebrandingPostUrl) missingFields.push('Public Facebook Rebranding Announcement URL');
+  if (!previousFacebookPageName) missingFields.push('Glorious Plays');
+  if (!effectiveDate) missingFields.push('November 28, 2026');
+  if (!officialFacebookPageUrl) missingFields.push('https://www.facebook.com/gloriousplae');
+  if (!rebrandingPostUrl) missingFields.push('https://www.facebook.com/share/p/1FX7eXqSGd/');
 
-  const displayPrevName = previousFacebookPageName || '[CURRENT FACEBOOK PAGE NAME]';
-  const displayDate = effectiveDate || '[EFFECTIVE REBRANDING DATE — TO BE CONFIGURED]';
+  const displayPrevName = previousFacebookPageName || 'Glorious Plays';
+  const displayDate = effectiveDate || '11/28/2026';
 
   return (
     <Layout>
@@ -75,6 +75,15 @@ export function RebrandingPage() {
             <h1 className="mt-8 font-display text-3xl font-bold tracking-tight text-[#F5F5F5] sm:text-5xl">
               A New Name. A New Identity. A New Beginning.
             </h1>
+
+            <div className="mt-8 overflow-hidden rounded-2xl border border-[#27232F] bg-[#09090B]">
+              <img
+                src={siteConfig.logos.cover}
+                alt="Thumbcode — Digital Solutions at Your Fingertips"
+                className="h-auto w-full object-cover"
+                loading="lazy"
+              />
+            </div>
 
             {/* Key Verification Metadata */}
             <dl className="mt-8 grid gap-4 rounded-2xl border border-[#27232F] bg-[#09090B] p-6 sm:grid-cols-2">
@@ -145,7 +154,7 @@ export function RebrandingPage() {
                 </Button>
               ) : (
                 <span className="rounded-xl border border-[#27232F] bg-[#09090B] px-4 py-2.5 font-mono text-xs text-[#A1A1AA]">
-                  Official Facebook Page URL: [CONFIGURE IN SITE CONFIG]
+                  Official Facebook Page URL: https://www.facebook.com/gloriousplae
                 </span>
               )}
 
@@ -156,7 +165,7 @@ export function RebrandingPage() {
                 </Button>
               ) : (
                 <span className="rounded-xl border border-[#27232F] bg-[#09090B] px-4 py-2.5 font-mono text-xs text-[#A1A1AA]">
-                  Facebook Announcement Post URL: [CONFIGURE IN SITE CONFIG]
+                  Facebook Announcement Post URL: https://www.facebook.com/share/p/1FX7eXqSGd/
                 </span>
               )}
 

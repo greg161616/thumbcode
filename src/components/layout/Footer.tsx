@@ -90,7 +90,7 @@ export function Footer() {
                   <FacebookIcon className="h-4 w-4 text-[#8B5CF6]" />
                   <span>
                     Facebook Page
-                    {!siteConfig.contact.facebookConfigured && ' (Configure URL)'}
+                    {!siteConfig.contact.facebookConfigured && ' https://www.facebook.com/gloriousplae'}
                   </span>
                 </a>
               </li>
@@ -116,7 +116,7 @@ export function Footer() {
                   </a>
                 ) : (
                   <span className="font-mono text-xs text-[#A1A1AA]">
-                    Email: Configure in src/config/site.ts
+                    Email: Thumbcode16@gmail.com
                   </span>
                 )}
               </li>

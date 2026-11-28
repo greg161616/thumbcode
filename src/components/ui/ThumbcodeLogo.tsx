@@ -22,7 +22,7 @@ export function ThumbcodeLogo({
       <img
         src={siteConfig.logos.icon}
         alt="Thumbcode purple fingerprint and code symbol logo"
-        className={`${sizeMap[size]} shrink-0 rounded-xl`}
+        className={`${sizeMap[size]} shrink-0 rounded-xl object-cover`}
         width={40}
         height={40}
       />

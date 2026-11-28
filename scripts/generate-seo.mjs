@@ -132,7 +132,7 @@ function escapeAttr(str) {
 
 for (const route of routes) {
   const canonical = `${siteUrl}${route.path === '/' ? '' : route.path}`;
-  const ogImage = `${siteUrl}/images/og-preview.svg`;
+  const ogImage = `${siteUrl}/images/cover.png`;
   const jsonLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': route.path === '/' ? 'ProfessionalService' : 'WebPage',

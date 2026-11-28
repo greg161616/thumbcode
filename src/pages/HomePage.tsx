@@ -433,8 +433,16 @@ export function HomePage() {
 
       {/* Final Call-to-Action */}
       <section className="border-t border-[#27232F]/70 py-20 sm:py-28">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <Reveal>
+            <div className="mb-10 overflow-hidden rounded-3xl border border-[#27232F] bg-[#121016]/80 shadow-2xl shadow-[#8B5CF6]/10">
+              <img
+                src={siteConfig.logos.cover}
+                alt="Thumbcode — Digital Solutions at Your Fingertips"
+                className="h-auto w-full object-cover"
+                loading="lazy"
+              />
+            </div>
             <h2 className="font-display text-3xl font-bold tracking-tight text-[#F5F5F5] sm:text-5xl">
               Have an Idea? Let&apos;s Build It.
             </h2>
